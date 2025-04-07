@@ -1,12 +1,12 @@
 {
   "files": {
-    "main.css": "/AcademicDissect/static/css/main.5e3c420c.css",
-    "main.js": "/AcademicDissect/static/js/main.f370932b.js",
+    "main.css": "/AcademicDissect/static/css/main.f23ecd28.css",
+    "main.js": "/AcademicDissect/static/js/main.3a5b8f57.js",
     "static/js/206.51c4d886.chunk.js": "/AcademicDissect/static/js/206.51c4d886.chunk.js",
     "index.html": "/AcademicDissect/index.html"
   },
   "entrypoints": [
-    "static/css/main.5e3c420c.css",
-    "static/js/main.f370932b.js"
+    "static/css/main.f23ecd28.css",
+    "static/js/main.3a5b8f57.js"
   ]
 }
